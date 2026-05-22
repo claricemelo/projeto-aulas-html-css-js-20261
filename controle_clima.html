@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+
+   font-family:Arial;
+   background:#fef3c7;
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:white;
+   width:300px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+input, button{
+
+   width:90%;
+   padding:10px;
+   margin:5px;
+
+}
+
+button{
+
+   background:#f59e0b;
+   color:white;
+   border:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Controle de Temperatura</h1>
+
+<input
+type="number"
+id="temperatura"
+placeholder="Digite a temperatura">
+
+<button onclick="verificarClima()">
+
+Verificar
+
+</button>
+
+<h2 id="resultado"></h2>
+
+</main>
+
+<script>
+
+function verificarClima(){
+
+   let temperatura =
+   Number(document.getElementById("temperatura").value);
+
+   if(temperatura <= 20){
+
+      document.getElementById("resultado").innerHTML =
+
+      "Clima Frio";
+
+   }
+
+   else{
+
+      document.getElementById("resultado").innerHTML =
+
+      "Clima Quente";
+
+   }
+
+}
+
+/* MELHORIAS:
+
+1. Inserir clima:
+   Frio, Agradável e Quente
+
+2. Alterar cores conforme temperatura
+
+3. Inserir ícones
+
+4. Mostrar máxima e mínima
+
+5. Inserir imagem do clima
+
+6. Validar campo vazio
+
+*/
+
+</script>
+
+</body>
+</html>

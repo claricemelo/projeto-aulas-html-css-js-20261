@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+
+   font-family:Arial;
+   background:#ede9fe;
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:white;
+   width:300px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+input, button{
+
+   width:90%;
+   padding:10px;
+   margin:5px;
+
+}
+
+button{
+
+   background:#7c3aed;
+   color:white;
+   border:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Lista de Tarefas</h1>
+
+<input
+type="text"
+id="tarefa"
+placeholder="Digite uma tarefa">
+
+<button onclick="adicionar()">
+
+Adicionar
+
+</button>
+
+<div id="lista"></div>
+
+</main>
+
+<script>
+
+function adicionar(){
+
+   let tarefa =
+   document.getElementById("tarefa").value;
+
+   document.getElementById("lista").innerHTML +=
+
+   "<p>" + tarefa + "</p>";
+
+   /* MELHORIAS:
+
+   1. Criar botão limpar
+   2. Inserir emoji
+   3. Adicionar data
+   4. Trocar cores
+   5. Contar tarefas
+   6. Marcar concluída
+
+   */
+
+}
+
+</script>
+
+</body>
+</html>

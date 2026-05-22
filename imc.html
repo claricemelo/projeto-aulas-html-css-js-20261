@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+
+   font-family:Arial;
+   background:#dcfce7;
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:white;
+   width:300px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+input, button{
+
+   width:90%;
+   padding:10px;
+   margin:5px;
+
+}
+
+button{
+
+   background:#16a34a;
+   color:white;
+   border:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Calculadora IMC</h1>
+
+<input
+type="number"
+id="peso"
+placeholder="Digite o peso">
+
+<input
+type="number"
+id="altura"
+placeholder="Digite a altura">
+
+<button onclick="calcularIMC()">
+
+Calcular IMC
+
+</button>
+
+<h2 id="resultado"></h2>
+
+</main>
+
+<script>
+
+function calcularIMC(){
+
+   let peso =
+   Number(document.getElementById("peso").value);
+
+   let altura =
+   Number(document.getElementById("altura").value);
+
+   let imc =
+   peso / (altura * altura);
+
+   document.getElementById("resultado").innerHTML =
+
+   "IMC: " + imc.toFixed(2);
+
+   /* MELHORIAS:
+
+   1. Mostrar classificação:
+      - Abaixo do peso
+      - Peso normal
+      - Sobrepeso
+
+   2. Trocar cores do sistema
+
+   3. Inserir imagem
+
+   4. Validar campos vazios
+
+   5. Mostrar tabela IMC
+
+   6. Mostrar mensagem saudável
+
+   */
+
+}
+
+</script>
+
+</body>
+</html>

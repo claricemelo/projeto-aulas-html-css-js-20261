@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+
+   font-family:Arial;
+   background:#f3e8ff;
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:white;
+   width:350px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+input, button{
+
+   width:90%;
+   padding:10px;
+   margin:5px;
+
+}
+
+button{
+
+   background:#7c3aed;
+   color:white;
+   border:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Média de Números</h1>
+
+<input
+type="number"
+id="numero"
+placeholder="Digite um número">
+
+<button onclick="adicionarNumero()">
+
+Adicionar
+
+</button>
+
+<div id="lista"></div>
+
+<h2 id="resultado"></h2>
+
+</main>
+
+<script>
+
+let numeros = [];
+
+function adicionarNumero(){
+
+   let numero =
+   Number(document.getElementById("numero").value);
+
+   numeros.push(numero);
+
+   document.getElementById("lista").innerHTML +=
+
+   "<p>" + numero + "</p>";
+
+   let soma = 0;
+
+   for(let i = 0; i < numeros.length; i++){
+
+      soma = soma + numeros[i];
+
+   }
+
+   let media = soma / numeros.length;
+
+   document.getElementById("resultado").innerHTML =
+
+   "Média: " + media.toFixed(1);
+
+   /* MELHORIAS:
+
+   1. Mostrar mediana
+
+   2. Mostrar moda
+
+   3. Mostrar maior número
+
+   4. Mostrar menor número
+
+   5. Ordenar números
+
+   6. Trocar layout
+
+   */
+
+}
+
+</script>
+
+</body>
+</html>

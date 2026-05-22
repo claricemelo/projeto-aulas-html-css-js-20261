@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+
+   font-family:Arial;
+   background:#dcfce7;
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:white;
+   width:350px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+input, button{
+
+   width:90%;
+   padding:10px;
+   margin:5px;
+
+}
+
+button{
+
+   background:#16a34a;
+   color:white;
+   border:none;
+
+}
+
+#lista{
+
+   margin-top:15px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Cadastro de Alunos</h1>
+
+<input
+type="text"
+id="nome"
+placeholder="Nome do aluno">
+
+<input
+type="text"
+id="curso"
+placeholder="Curso">
+
+<button onclick="cadastrarAluno()">
+
+Cadastrar
+
+</button>
+
+<div id="lista"></div>
+
+</main>
+
+<script>
+
+function cadastrarAluno(){
+
+   let nome =
+   document.getElementById("nome").value;
+
+   let curso =
+   document.getElementById("curso").value;
+
+   document.getElementById("lista").innerHTML +=
+
+   "<p>" +
+
+   nome +
+
+   " - " +
+
+   curso +
+
+   "</p>";
+
+}
+
+/* MELHORIAS:
+
+1. Inserir idade
+
+2. Inserir turma
+
+3. Inserir média
+
+4. Criar busca de aluno
+
+5. Excluir aluno
+
+6. Trocar layout
+
+*/
+
+</script>
+
+</body>
+</html>

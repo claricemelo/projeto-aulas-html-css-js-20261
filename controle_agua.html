@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+
+   font-family:Arial;
+   background:#dbeafe;
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:white;
+   width:300px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+button{
+
+   width:90%;
+   padding:10px;
+   margin:10px;
+   background:#2563eb;
+   color:white;
+   border:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Controle de Água</h1>
+
+<button onclick="beberAgua()">
+
+Beber Água
+
+</button>
+
+<h2 id="resultado">
+
+0 Copos
+
+</h2>
+
+</main>
+
+<script>
+
+let copos = 0;
+
+function beberAgua(){
+
+   copos = copos + 1;
+
+   document.getElementById("resultado").innerHTML =
+
+   copos + " Copos";
+
+   /* MELHORIAS:
+
+   1. Meta diária
+
+   2. Alterar cores
+
+   3. Mostrar litros
+
+   4. Inserir imagem
+
+   5. Mostrar mensagem motivacional
+
+   6. Criar botão zerar
+
+   */
+
+}
+
+</script>
+
+</body>
+</html>

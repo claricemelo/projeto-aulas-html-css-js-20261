@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Controle de Gastos</title>
+
+<style>
+
+/* CORES DO SISTEMA */
+
+:root{
+
+   --azul:#2563eb;
+   --cinza:#f1f5f9;
+   --branco:white;
+
+}
+
+body{
+
+   font-family:Arial;
+   background:var(--cinza);
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:var(--branco);
+   width:300px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+/* MELHORIA:
+Podem:
+- trocar cores
+- alterar largura
+- inserir sombra
+- mudar fonte */
+
+input, select, button{
+
+   width:90%;
+   padding:10px;
+   margin:5px;
+
+}
+
+button{
+
+   background:var(--azul);
+   color:white;
+   border:none;
+
+}
+
+/* MELHORIA:
+Criar efeito hover no botão */
+
+#lista{
+
+   margin-top:20px;
+   text-align:left;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Controle de Gastos</h1>
+
+<!-- MELHORIA:
+Adicionar ícone ou imagem -->
+
+<input
+type="number"
+id="valor"
+placeholder="Digite o valor">
+
+<select id="categoria">
+
+<option>Alimentação</option>
+
+<option>Transporte</option>
+
+<option>Lazer</option>
+
+<option>Outros</option>
+
+</select>
+
+<!-- MELHORIA:
+Adicionar novas categorias -->
+
+<button onclick="adicionarGasto()">
+
+Adicionar
+
+</button>
+
+<div id="lista"></div>
+
+<h2 id="total">
+
+Total: R$ 0.00
+
+</h2>
+
+<!-- MELHORIA:
+Criar mensagem de limite -->
+
+</main>
+
+<script>
+
+/* ARRAY */
+
+let gastos = [];
+
+/* FUNÇÃO */
+
+function adicionarGasto(){
+
+   /* PEGAR VALOR */
+
+   let valor =
+   Number(document.getElementById("valor").value);
+
+   /* PEGAR CATEGORIA */
+
+   let categoria =
+   document.getElementById("categoria").value;
+
+   /* VALIDAR */
+
+   if(valor <= 0){
+
+      alert("Digite um valor válido");
+
+      return;
+
+   }
+
+   /* GUARDAR VALOR */
+
+   gastos.push(valor);
+
+   /* MOSTRAR NA TELA */
+
+   document.getElementById("lista").innerHTML +=
+
+   "<p>" +
+
+   categoria +
+
+   " - R$ " +
+
+   valor.toFixed(2) +
+
+   "</p>";
+
+   /* SOMAR */
+
+   let total = 0;
+
+   for(let i = 0; i < gastos.length; i++){
+
+      total = total + gastos[i];
+
+   }
+
+   /* MOSTRAR TOTAL */
+
+   document.getElementById("total").innerHTML =
+
+   "Total: R$ " + total.toFixed(2);
+
+   /* LIMPAR CAMPO */
+
+   document.getElementById("valor").value = "";
+
+}
+
+/* MELHORIAS POSSÍVEIS:
+
+1. Criar limite de gastos:
+if(total > 100)
+
+2. Mostrar mensagem:
+"Você gastou muito"
+
+3. Criar botão limpar
+
+4. Criar botão remover
+
+5. Mostrar quantidade de gastos
+
+6. Inserir data
+
+7. Trocar cor quando total aumentar
+
+*/
+
+</script>
+
+</body>
+
+</html>

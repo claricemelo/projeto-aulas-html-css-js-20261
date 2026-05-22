@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+
+   font-family:Arial;
+   background:#fef3c7;
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:white;
+   width:300px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+select, button{
+
+   width:90%;
+   padding:10px;
+   margin:5px;
+
+}
+
+button{
+
+   background:#f59e0b;
+   color:white;
+   border:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Pedido de Lanches</h1>
+
+<select id="lanche">
+
+<option>Pizza</option>
+
+<option>X-Burguer</option>
+
+<option>Batata</option>
+
+</select>
+
+<button onclick="mostrarValor()">
+
+Mostrar Valor
+
+</button>
+
+<h2 id="resultado"></h2>
+
+</main>
+
+<script>
+
+function mostrarValor(){
+
+   let lanche =
+   document.getElementById("lanche").value;
+
+   let valor = 0;
+
+   switch(lanche){
+
+      case "Pizza":
+
+      valor = 20;
+
+      break;
+
+      case "X-Burguer":
+
+      valor = 15;
+
+      break;
+
+      case "Batata":
+
+      valor = 10;
+
+      break;
+
+   }
+
+   document.getElementById("resultado").innerHTML =
+
+   "Valor: R$ " + valor;
+
+   /* MELHORIAS:
+
+   1. Inserir quantidade
+   2. Calcular total
+   3. Adicionar bebida
+   4. Inserir imagens
+   5. Trocar cores
+   6. Mostrar tempo de entrega
+
+   */
+
+}
+
+</script>
+
+</body>
+</html>

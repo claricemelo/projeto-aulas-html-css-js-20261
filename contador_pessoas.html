@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+
+   font-family:Arial;
+   background:#fee2e2;
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:white;
+   width:300px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+button{
+
+   width:40%;
+   padding:10px;
+   margin:5px;
+   border:none;
+   color:white;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Contador</h1>
+
+<button
+style="background:green"
+onclick="entrar()">
+
+Entrar
+
+</button>
+
+<button
+style="background:red"
+onclick="sair()">
+
+Sair
+
+</button>
+
+<h2 id="resultado">
+
+0 Pessoas
+
+</h2>
+
+</main>
+
+<script>
+
+let pessoas = 0;
+
+function entrar(){
+
+   pessoas = pessoas + 1;
+
+   document.getElementById("resultado").innerHTML =
+
+   pessoas + " Pessoas";
+
+}
+
+function sair(){
+
+   if(pessoas > 0){
+
+      pessoas = pessoas - 1;
+
+   }
+
+   document.getElementById("resultado").innerHTML =
+
+   pessoas + " Pessoas";
+
+}
+
+/* MELHORIAS:
+
+1. Criar limite máximo
+
+2. Mostrar "Lotado"
+
+3. Trocar cor ao lotar
+
+4. Inserir capacidade máxima
+
+5. Inserir botão zerar
+
+6. Mostrar histórico
+
+*/
+
+</script>
+
+</body>
+</html>

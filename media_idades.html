@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+body{
+
+   font-family:Arial;
+   background:#e0f2fe;
+   text-align:center;
+   padding:30px;
+
+}
+
+main{
+
+   background:white;
+   width:350px;
+   margin:auto;
+   padding:20px;
+   border-radius:10px;
+
+}
+
+input, button{
+
+   width:90%;
+   padding:10px;
+   margin:5px;
+
+}
+
+button{
+
+   background:#0284c7;
+   color:white;
+   border:none;
+
+}
+
+#lista{
+
+   margin-top:15px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Lista de Idades</h1>
+
+<input
+type="number"
+id="idade"
+placeholder="Digite a idade">
+
+<button onclick="adicionarIdade()">
+
+Adicionar Idade
+
+</button>
+
+<div id="lista"></div>
+
+<h2 id="media"></h2>
+
+</main>
+
+<script>
+
+let idades = [];
+
+function adicionarIdade(){
+
+   let idade =
+   Number(document.getElementById("idade").value);
+
+   idades.push(idade);
+
+   document.getElementById("lista").innerHTML +=
+
+   "<p>" + idade + " anos</p>";
+
+   let soma = 0;
+
+   for(let i = 0; i < idades.length; i++){
+
+      soma = soma + idades[i];
+
+   }
+
+   let media = soma / idades.length;
+
+   document.getElementById("media").innerHTML =
+
+   "Média: " + media.toFixed(1);
+
+   /* MELHORIAS:
+
+   1. Mostrar maior idade
+
+   2. Mostrar menor idade
+
+   3. Mostrar quantidade de pessoas
+
+   4. Trocar cores
+
+   5. Inserir botão limpar
+
+   6. Mostrar faixa etária:
+      Criança, Adulto, Idoso
+
+   */
+
+}
+
+</script>
+
+</body>
+</html>
